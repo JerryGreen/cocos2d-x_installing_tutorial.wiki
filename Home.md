@@ -1,6 +1,6 @@
 Welcome to the cocos2d-x installing guide!
 
-# Installing on Windows.
+# Installing on Windows
 
 ### [Download and install Cocos2d-x and Cocos from official site](http://www.cocos2d-x.org/download)
 
@@ -20,4 +20,4 @@ That's minimal requirements for compiling cocos2d-x games for Windows:
 
 ![Common Tools for Visual C++ 2015](http://i.imgur.com/FaX9dBP.png)
 
-Editing...
+To be continued...
