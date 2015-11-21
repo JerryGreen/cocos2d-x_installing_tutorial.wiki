@@ -4,7 +4,9 @@ Welcome to the cocos2d-x installing guide!
 
 ### [Download and install Cocos2d-x and Cocos from official site](http://www.cocos2d-x.org/download)
 
-Cocos2d-x is for developing only. Cocos(Studio) is for designing mostly.
+Cocos2d-x is for developing only. Cocos(Studio) is for designing mostly. I recommend both.
+
+Btw, you don't need actually install Cocos2d-x. Just unzip it somewhere (for example, to Program Files).
 
 ### [Download and install Python 2.7](https://www.python.org/downloads/)
 
