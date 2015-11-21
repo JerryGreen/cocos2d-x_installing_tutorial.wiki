@@ -1,4 +1,4 @@
-Welcome to the cocos2d-x installing tutorial!
+Welcome to the cocos2d-x installing guide!
 
 # Installing on Windows.
 
@@ -8,10 +8,14 @@ Cocos2d-x is for developing only. Cocos(Studio) is for designing mostly.
 
 ### [Download and install Python 2.7](https://www.python.org/downloads/)
 
-It's important to add python.exe to Path. It's also very important to install 2.7.x version and not 3+.
+It's very important to install 2.7.x version and not 3+. It's also important to add python.exe to Path:
 
 ![It's important to add python.exe to Path](http://i.imgur.com/D96Uwr7.png)
 
-###
+### [Install common tools for Visual C++](https://www.visualstudio.com/products/visual-studio-community-vs)
 
-4. kek
+That's minimal requirements for compiling cocos2d-x games for Windows:
+
+![Common Tools for Visual C++ 2015](http://i.imgur.com/FaX9dBP.png)
+
+Editing...
