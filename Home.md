@@ -20,7 +20,7 @@ That's minimal requirements for compiling cocos2d-x games for Windows:
 
 ![Common Tools for Visual C++ 2015](http://i.imgur.com/FaX9dBP.png)
 
-### If you plan to compile on Android
+### If you plan to compile .apk for Android
 
 #### [Download and install NDK](http://developer.android.com/ndk/downloads/index.html)
 
