@@ -25,3 +25,13 @@ That's minimal requirements for compiling cocos2d-x games for Windows:
 #### [Download and install NDK](http://developer.android.com/ndk/downloads/index.html)
 
 To be continued...
+
+# Creating a project
+
+## With CocoStudio
+
+To be continued...
+
+## With console
+
+To be continued...
