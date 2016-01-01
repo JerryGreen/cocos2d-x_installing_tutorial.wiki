@@ -38,13 +38,11 @@ Download the latest version of the installer. Install it. Easy.
 
 Scroll down to "Other Download Options" > "SDK Tools Only". Download the latest version of the installer. Unzip it to somewhere (remember that I recommend "C:\Cocos\tools"?).
 
-# Creating/compiling/running a project
-
-## With Cocos Studio
+# Creating/running/compiling a project with Cocos Studio
 
 Start the Cocos Studio (finally!).
 
-### Setting up some preferences
+## Setting up some preferences
 
 Go to "Edit" > "Preferences" > "Platform".
 
@@ -56,6 +54,6 @@ If you are following my guide it's already installed. All that you need is to cl
 
 To be continued...
 
-## With a console
+# Creating/running/compiling a project with a console
 
 To be continued...
