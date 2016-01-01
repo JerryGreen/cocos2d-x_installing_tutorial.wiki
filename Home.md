@@ -4,9 +4,7 @@ Welcome to the cocos2d-x installing guide!
 
 ### [Download and install Cocos2d-x and Cocos from official site](http://www.cocos2d-x.org/download)
 
-Cocos2d-x is for developing only. Cocos(Studio) is for designing mostly. I recommend both.
-
-The simplest option is to download "Cocos for Mac/Win with framework". Otherwise, you will need to do a few steps more.
+Cocos2d-x is for developing only. Cocos(Studio) is for designing mostly. I recommend "Cocos for Mac/Win with framework" option (they both are included).
 
 ### [Download and install Python 2.7](https://www.python.org/downloads/)
 
@@ -18,11 +16,11 @@ It's very important to install 2.7.x version and not 3+. It's also important to 
 
 ### [Install common tools for Visual C++](https://www.visualstudio.com/products/visual-studio-community-vs)
 
-> `THE SECTION IS EDITING`
-
 That's minimal requirements for compiling cocos2d-x games for Windows:
 
 ![Common Tools for Visual C++ 2015](http://i.imgur.com/FaX9dBP.png)
+
+To be continued...
 
 ### If you plan to compile .apk for Android
 
@@ -54,7 +52,9 @@ You should see something like this:
 
 ![Preferences of Cocos Studio](http://i.imgur.com/UNTNMTJ.png?1)
 
-If you are following to my guide it's already installed. All that you need is to click "Browse..." and find all kinds of that shit (SDK, NDK, JDK).
+If you are following my guide it's already installed. All that you need is to click "Browse..." and find all kinds of that shit (SDK, NDK, JDK).
+
+To be continued...
 
 ## With a console
 
