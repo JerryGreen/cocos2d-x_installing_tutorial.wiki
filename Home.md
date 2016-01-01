@@ -18,36 +18,44 @@ It's very important to install 2.7.x version and not 3+. It's also important to 
 
 ### [Install common tools for Visual C++](https://www.visualstudio.com/products/visual-studio-community-vs)
 
+> `THE SECTION IS EDITING`
+
 That's minimal requirements for compiling cocos2d-x games for Windows:
 
 ![Common Tools for Visual C++ 2015](http://i.imgur.com/FaX9dBP.png)
 
 ### If you plan to compile .apk for Android
 
+I recommend to install following things to "C:\Cocos\tools", cause of Cocos Studio uses this path by default for Python (although it's not necessary).
+
 #### [Download and install NDK](http://developer.android.com/ndk/downloads/index.html)
 
 Download the latest version of the installer. Install it. Easy.
-
-> `IMPORTANT` Cocos Studio will search it in "C:\Cocos\tools" folder (for those who will use it), so I recommend this path.
 
 #### [Download and install JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 Download the latest version of the installer. Install it. Easy.
 
-> `IMPORTANT` Cocos Studio will search it in "C:\Cocos\tools" folder (for those who will use it), so I recommend this path.
-
 #### [Download and install SDK](http://developer.android.com/sdk/index.html)
 
-Scroll down to "Other Download Options" > "SDK Tools Only". Download the latest version of the installer. Unzip it to somewhere.
+Scroll down to "Other Download Options" > "SDK Tools Only". Download the latest version of the installer. Unzip it to somewhere (remember that I recommend "C:\Cocos\tools"?).
 
-> `IMPORTANT` Cocos Studio will search it in "C:\Cocos\tools" folder (for those who will use it), so I recommend this path.
+# Creating/compiling/running a project
 
-# Creating a project
+## With Cocos Studio
 
-## With CocoStudio
+Start the Cocos Studio (finally!).
 
-To be continued...
+### Setting up some preferences
 
-## With console
+Go to "Edit" > "Preferences" > "Platform".
+
+You should see something like this:
+
+![Preferences of Cocos Studio](http://i.imgur.com/UNTNMTJ.png?1)
+
+If you are following to my guide it's already installed. All that you need is to click "Browse..." and find all kinds of that shit (SDK, NDK, JDK).
+
+## With a console
 
 To be continued...
