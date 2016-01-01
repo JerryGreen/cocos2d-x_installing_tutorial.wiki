@@ -6,9 +6,11 @@ Welcome to the cocos2d-x installing guide!
 
 Cocos2d-x is for developing only. Cocos(Studio) is for designing mostly. I recommend both.
 
-Btw, you don't need actually install Cocos2d-x. Just unzip it somewhere (for example, to Program Files).
+The simplest option is to download "Cocos for Mac/Win with framework". Otherwise, you will need to do a few steps more.
 
 ### [Download and install Python 2.7](https://www.python.org/downloads/)
+
+> `IMPORTANT` You don't need that if you have chosen "Cocos for Mac/Win with framework". It's already included.
 
 It's very important to install 2.7.x version and not 3+. It's also important to add python.exe to Path:
 
@@ -24,7 +26,21 @@ That's minimal requirements for compiling cocos2d-x games for Windows:
 
 #### [Download and install NDK](http://developer.android.com/ndk/downloads/index.html)
 
-To be continued...
+Download the latest version of the installer. Install it. Easy.
+
+> `IMPORTANT` Cocos Studio will search it in "C:\Cocos\tools" folder (for those who will use it), so I recommend this path.
+
+#### [Download and install JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+Download the latest version of the installer. Install it. Easy.
+
+> `IMPORTANT` Cocos Studio will search it in "C:\Cocos\tools" folder (for those who will use it), so I recommend this path.
+
+#### [Download and install SDK](http://developer.android.com/sdk/index.html)
+
+Scroll down to "Other Download Options" > "SDK Tools Only". Download the latest version of the installer. Unzip it to somewhere.
+
+> `IMPORTANT` Cocos Studio will search it in "C:\Cocos\tools" folder (for those who will use it), so I recommend this path.
 
 # Creating a project
 
